@@ -47,6 +47,7 @@
 
 * **[Uneed](https://www.uneed.best/)** - Curated directory of tools and resources
 * **[SaaSHub](https://www.saashub.com/)** - Software alternatives directory
+* **[SaaSCity](https://saascity.io/)** - Gamified SaaS directory rendered as an isometric city map
 * **[AlternativeTo](https://alternativeto.net/)** - Find alternatives to popular software
 * **[Startup Stash](https://startupstash.com/)** - Curated startup resources
 * **[1000 Tools](https://1000.tools/)** - Directory of online tools
