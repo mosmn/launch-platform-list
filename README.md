@@ -17,6 +17,7 @@
 * **[Betapage](https://betapage.co/)** - Daily startup discovery site
 * **[MicroLaunch](https://microlaunch.net/)** - Launch platform for startups
 * **[Fazier](https://fazier.com/)** - Product Hunt alternative and app discovery
+* **[RankInPublic](https://rankinpublic.xyz/)** - Startup & SaaS launch leaderboard (DR 55) with free listing, free dofollow upgrade, and keyless Agent API (`POST /api/agent/submit`, `/llms.txt`)
 
 ---
 
